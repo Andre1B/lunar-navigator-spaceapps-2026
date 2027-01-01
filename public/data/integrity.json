@@ -1,58 +1,58 @@
 {
  "schemaVersion": "1.0.0",
  "purpose": "Identify the exact derived dataset used by the app and by downloaded comparison reports. Hashes cover the files' current bytes; input data hashes are in manifest.provenance.",
- "hashedAtUtc": "2026-12-31T11:40:00Z",
- "manifestGeneratedAtUtc": "2026-12-31T11:39:33Z",
+ "hashedAtUtc": "2027-01-01T12:01:56Z",
+ "manifestGeneratedAtUtc": "2027-01-01T12:01:15Z",
  "files": [
   {
    "file": "manifest.json",
    "bytes": 13784,
-   "sha256": "e5792bb7d1d06d73c308af90c90d6a21256d14bfe07b243aff59a13e3f40710a"
+   "sha256": "367d558f72235e302f848a2a9420697a04f17157cb553be55bae812c8a2e816f"
   },
   {
    "file": "sky.json",
-   "bytes": 2697125,
-   "sha256": "f602d72d3602ceb5adb12c3cf522b91945d0264845b74269fe567356d45ef171"
+   "bytes": 2697065,
+   "sha256": "5d61c3f92d8207a5f63912e1ccb00ef12c9d151632be166b0006f39c6c9ecd86"
   },
   {
    "file": "planets.json",
-   "bytes": 4718555,
-   "sha256": "afe59dd9712b13bec8333b098428b2ecb4d2c3e14441877ede2082d1581ed432"
+   "bytes": 4718475,
+   "sha256": "7f7e53c7b93a186bb291f13e0ed602eebc5fbc8274b795563cf130b7fc539d25"
   },
   {
    "file": "validation.json",
-   "bytes": 15224,
-   "sha256": "b09cbfbe4fcfc57742403e0fbf5104ff4f6b55cab21664854857c250f24b3c66"
+   "bytes": 15223,
+   "sha256": "eb50cc9d5ca06b9f3971a5443acbe4c2d768bfda87c635c5997af49b966ff22a"
   },
   {
    "file": "sites/connecting-ridge.json",
-   "bytes": 2700855,
-   "sha256": "956b08d6321a9b65e747e6b7bd7d4742882d1fcd294359a29deaab032ff5d548"
+   "bytes": 2700857,
+   "sha256": "9cc91dec142feac98f5ffcae9fb619e93cc0aa108b32daeb55fc7b60217d4842"
   },
   {
    "file": "sites/shackleton-rim.json",
-   "bytes": 2736216,
-   "sha256": "6c3c670960024cb2f7d597a9cd7fbbceb089365983d86de0bead4cab98a203dd"
+   "bytes": 2736404,
+   "sha256": "49c450a2e68700cff9611f1346c32ea501351fecced2d887d6eb7712e99fbfb9"
   },
   {
    "file": "sites/nobile-rim-1.json",
-   "bytes": 2669019,
-   "sha256": "09f9ad75c162ad4b170dcdd8e18885c2c5be63e3c20aefcd7ab9dc7c9f9e9095"
+   "bytes": 2669061,
+   "sha256": "625775d07218c145781b5bc379ffcb607f49e1919b3bc3922c96d430beb8a470"
   },
   {
    "file": "sites/malapert-massif.json",
-   "bytes": 2685308,
-   "sha256": "fd38db0b6cd860df96a4e8d892091bde7f071894fbf863199a861b56f1fb5bbc"
+   "bytes": 2685347,
+   "sha256": "1387b4d5e701fb7092ff4b2ce9dc2bae464c4d37ce46074bd9717b9e5d0c67b9"
   },
   {
    "file": "sites/connecting-neighbor.json",
-   "bytes": 2677647,
-   "sha256": "4299452cef052fa87d50097c7d689df9f27559fce82d643af615dd0f0291906f"
+   "bytes": 2677410,
+   "sha256": "92252b8657d8696a3e8a67ceaf50b679843918234d7a7b11042a807868b9e1a2"
   },
   {
    "file": "sites/shackleton-neighbor.json",
-   "bytes": 2716008,
-   "sha256": "9c927514320c1d202d7b690d32482047f66bb6a33c2d54a478f78eb5d21b5936"
+   "bytes": 2715517,
+   "sha256": "d2dc826f48d089f06e1502f695e397872ee4441e3bd6a686d1ab186451d6daa7"
   }
  ],
  "generator": "scientific/hash_dataset.py"
