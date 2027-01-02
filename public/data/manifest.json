@@ -1,9 +1,9 @@
 {
  "schemaVersion": "1.0.0",
- "generatedAtUtc": "2027-01-01T12:01:15Z",
+ "generatedAtUtc": "2027-01-02T10:55:10Z",
  "period": {
-  "startUtc": "2026-01-01T00:00:00Z",
-  "endUtc": "2028-01-01T00:00:00Z",
+  "startUtc": "2026-01-02T00:00:00Z",
+  "endUtc": "2028-01-02T00:00:00Z",
   "stepMinutes": 60,
   "sampleCount": 17521
  },
@@ -16,7 +16,7 @@
  ],
  "coveragePolicy": {
   "mode": "rolling-calendar-years",
-  "asOfUtcDate": "2027-01-01",
+  "asOfUtcDate": "2027-01-02",
   "calendarYearsBefore": 1,
   "calendarYearsAfter": 1,
   "boundaryConvention": "Both UTC midnight endpoints included in sample arrays; interval durations exclude the final endpoint.",
